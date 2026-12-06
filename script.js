@@ -114,7 +114,7 @@ const albumler = [
 			{ ad: "Optimistic" },
 			{ ad: "In Limbo" },
 			{ ad: "Idioteque" },
-			{ ad: "Monring Bell" },
+			{ ad: "Morning Bell" },
 			{ ad: "Motion Picture Soundtrack" },
 			{ ad: "Untitled" }
 		]
@@ -132,7 +132,7 @@ const albumler = [
 			{ ad: "God Put a Smile upon Your Face" },
 			{ ad: "The Scientist" },
 			{ ad: "Clocks" },
-			{ ad: "Dayligth" },
+			{ ad: "Daylight" },
 			{ ad: "Green Eyes" },
 			{ ad: "Warning Sign" }
 		]
